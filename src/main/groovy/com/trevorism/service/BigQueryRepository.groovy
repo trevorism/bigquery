@@ -3,10 +3,12 @@ package com.trevorism.service
 import com.google.cloud.bigquery.*
 import com.google.gson.Gson
 
+import groovy.transform.TypeChecked
 import java.text.ParsePosition
 import java.text.SimpleDateFormat
 import java.util.concurrent.ConcurrentHashMap
 
+@TypeChecked
 @jakarta.inject.Singleton
 class BigQueryRepository implements DataRepository {
 
